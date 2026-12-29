@@ -1,0 +1,80 @@
+{
+  "title": "Stock FL Studio 8-Bus Starter Template",
+  "bpm": 124,
+  "beats": 4,
+  "channels": [
+    { "name": "Sub Sine", "plugin": "3x Osc", "format": "Fruity", "insert": 2 },
+    { "name": "Keys", "plugin": "FL Keys", "format": "Fruity", "insert": 3 },
+    { "name": "Lead", "plugin": "Sytrus", "format": "Fruity", "insert": 4 }
+  ],
+  "mixer": [
+    {
+      "insert": 0,
+      "name": "Master",
+      "fx": [
+        { "slot": 0, "plugin": "Fruity Parametric EQ 2", "format": "Fruity" },
+        { "slot": 1, "plugin": "Fruity Limiter", "format": "Fruity" }
+      ]
+    },
+    {
+      "insert": 1,
+      "name": "Drums Bus",
+      "db": -1.5,
+      "routeTo": [8],
+      "fx": [
+        { "slot": 0, "plugin": "Fruity Parametric EQ 2", "format": "Fruity" },
+        { "slot": 1, "plugin": "Fruity Soft Clipper", "format": "Fruity" }
+      ]
+    },
+    {
+      "insert": 2,
+      "name": "Bass Bus",
+      "db": -2.5,
+      "width": -1.0,
+      "routeTo": [8],
+      "fx": [
+        { "slot": 0, "plugin": "Fruity Parametric EQ 2", "format": "Fruity" }
+      ]
+    },
+    {
+      "insert": 3,
+      "name": "Keys Bus",
+      "db": -4.0,
+      "width": 0.45,
+      "routeTo": [8, 9],
+      "sends": { "9": -16 },
+      "fx": [
+        { "slot": 0, "plugin": "Fruity Parametric EQ 2", "format": "Fruity" }
+      ]
+    },
+    {
+      "insert": 4,
+      "name": "Lead Bus",
+      "db": -3.0,
+      "routeTo": [8, 9],
+      "sends": { "9": -14 },
+      "fx": [
+        { "slot": 0, "plugin": "Fruity Parametric EQ 2", "format": "Fruity" }
+      ]
+    },
+    {
+      "insert": 8,
+      "name": "PreMaster",
+      "db": -0.5,
+      "routeTo": [0],
+      "fx": [
+        { "slot": 0, "plugin": "Fruity Parametric EQ 2", "format": "Fruity" }
+      ]
+    },
+    {
+      "insert": 9,
+      "name": "Reverb Send",
+      "db": -6.0,
+      "routeTo": [8],
+      "fx": [
+        { "slot": 0, "plugin": "Fruity Reeverb 2", "format": "Fruity" },
+        { "slot": 1, "plugin": "Fruity Parametric EQ 2", "format": "Fruity" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "fl-studio-mcp",
+  "version": "1.0.0",
+  "description": "Programmatic FL Studio MCP server: compile .flp projects, bus routing, FX chains, and automation clips, render headlessly, run MIR mastering diagnostics, and control FL Studio live over MIDI SysEx.",
+  "type": "module",
+  "main": "server.mjs",
+  "bin": {
+    "fl-studio-mcp": "./server.mjs"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "scan": "node lib/catalog-plugins.mjs",
+    "test": "node --test test/mcp.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "fl-studio",
+    "mcp",
+    "model-context-protocol",
+    "music-production",
+    "flp",
+    "audio-mastering",
+    "mir",
+    "daw-automation"
+  ],
+  "author": "Andrei (djnsty23)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/djnsty23/fl-studio-mcp.git"
+  }
+}

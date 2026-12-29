@@ -1,0 +1,15 @@
+node_modules/
+plugin-catalog.json
+plugin-licenses.json
+decompose/
+out/
+tmp/
+*.flp
+*.wav
+*.mp3
+*.png
+*.json.bak
+__pycache__/
+*.pyc
+.env
+.env.*
